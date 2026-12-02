@@ -69,8 +69,9 @@ Technology professional with experience in software development, QA and data ana
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GereSantos&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GereSantos&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=GereSantos&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Stats"/>
+
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GereSantos&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
